@@ -12,6 +12,7 @@ A basic top-down 2D shooter game built with Python and Pygame.
     *   Enemies colliding with the player end the game.
 *   Scoring system: Points awarded for destroying enemies.
 *   Game Over state with score display.
+*   On-screen touch controls for movement and shooting.
 
 ## Requirements
 
@@ -56,6 +57,13 @@ A basic top-down 2D shooter game built with Python and Pygame.
 *   **Arrow Left:** Move player left
 *   **Arrow Right:** Move player right
 *   **Spacebar:** Shoot
+
+### On-Screen Controls (Mobile/Touch):
+
+These controls are designed for touch-enabled devices and supplement keyboard input.
+
+*   **Movement:** Use the directional arrow buttons (Up, Down, Left, Right) typically found on the bottom-left of the screen.
+*   **Shoot:** Use the circular shoot button typically found on the bottom-right of the screen.
 
 ## Future Enhancements (Planned from Original Request)
 
