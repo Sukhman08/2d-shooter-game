@@ -73,3 +73,7 @@ Package names in Termux occasionally shift across releases, so if `pygame` fails
 
 - High scores are tracked for the current play session only (nothing is saved to disk yet).
 - There are no sound effects, power-ups, or progressive difficulty waves yet — just the core arcade loop.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
